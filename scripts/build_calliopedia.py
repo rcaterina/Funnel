@@ -11,7 +11,7 @@ from fontTools.otlLib.builder import buildStatTable
 from fontTools.varLib.instancer import instantiateVariableFont
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / 'fonts/Funnel_Display/calliopedia/1.003'
+OUTPUT = ROOT / 'fonts/Funnel_Display/calliopedia/1.004'
 
 
 def main():
@@ -39,7 +39,7 @@ def main():
         font = instantiateVariableFont(TTFont(variable), {'wght': weight}, inplace=True, updateFontNames=True)
         font.recalcTimestamp = False
         font['head'].created = font['head'].modified = 3879014400
-        basename = f'funnel-display-calliopedia-1.003-{weight}'
+        basename = f'funnel-display-calliopedia-1.004-{weight}'
         for flavor in ('ttf', 'woff2'):
             font.flavor = None if flavor == 'ttf' else flavor
             target = OUTPUT / f'{basename}.{flavor}'
@@ -47,7 +47,7 @@ def main():
             artifacts.append({'file': target.name, 'sha256': hashlib.sha256(target.read_bytes()).hexdigest(),
                               'weight': weight, 'bytes': target.stat().st_size})
     (OUTPUT / 'manifest.json').write_text(json.dumps({
-        'family': 'Funnel Display Calliopedia', 'version': '1.003',
+        'family': 'Funnel Display Calliopedia', 'version': '1.004',
         'upstream': 'https://github.com/Dicotype/Funnel',
         'upstream_commit': '5f3a46a76b89b91e47d9c191042c91d73b7479c9',
         'added_codepoints': ['U+018F', 'U+0259'], 'artifacts': artifacts,

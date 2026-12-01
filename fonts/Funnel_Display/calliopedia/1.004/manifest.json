@@ -1,0 +1,36 @@
+{
+  "family": "Funnel Display Calliopedia",
+  "version": "1.004",
+  "upstream": "https://github.com/Dicotype/Funnel",
+  "upstream_commit": "5f3a46a76b89b91e47d9c191042c91d73b7479c9",
+  "added_codepoints": [
+    "U+018F",
+    "U+0259"
+  ],
+  "artifacts": [
+    {
+      "file": "funnel-display-calliopedia-1.004-700.ttf",
+      "sha256": "3a6ac99b85055cdf9dda4f0a4af8c29c65c86bf75bdd1e78575cfb7c1107d137",
+      "weight": 700,
+      "bytes": 44572
+    },
+    {
+      "file": "funnel-display-calliopedia-1.004-700.woff2",
+      "sha256": "4b8d977901e3d011edcda6e31faa9c5adccf8ad4b57beb03a0bab6a01bb2f881",
+      "weight": 700,
+      "bytes": 16888
+    },
+    {
+      "file": "funnel-display-calliopedia-1.004-800.ttf",
+      "sha256": "33357012313f678f5cf686e35d4ae29c1004a0fa2dfed3f7d6b11ea5fad13261",
+      "weight": 800,
+      "bytes": 44568
+    },
+    {
+      "file": "funnel-display-calliopedia-1.004-800.woff2",
+      "sha256": "c5c2be45b6ab3bdf54c01771bdce7d00f36979600ae727baa49df3302aaadb65",
+      "weight": 800,
+      "bytes": 16876
+    }
+  ]
+}

@@ -19,7 +19,7 @@ def capital_layer(font, master):
     Native weight interpolation keeps all curves compatible. Horizontal and
     vertical compensation use O's side and crown thickness respectively, rather
     than subtracting a fixed stroke amount that would weaken the crossbar.
-    The crossbar is then balanced to O's side stroke for display sizes.
+    The crossbar uses 95% of O's side stroke for a slightly lighter horizontal.
     """
     light = font.glyphs['e'].layers[font.masters[0].id]
     heavy = font.glyphs['e'].layers[font.masters[1].id]
@@ -53,8 +53,9 @@ def capital_layer(font, master):
     bar_bottom = outer.nodes[9].position.y
     bar_top = counter.nodes[5].position.y
     center = (bar_top + bar_bottom) / 2
-    bottom_shift = center - stem / 2 - bar_bottom
-    top_shift = center + stem / 2 - bar_top
+    bar_thickness = stem * 0.95
+    bottom_shift = center - bar_thickness / 2 - bar_bottom
+    top_shift = center + bar_thickness / 2 - bar_top
     # Keep the bar and both adjoining counter curves continuous while thickening
     # the bar; its original enlarged width would otherwise look too light.
     for index in (9, 10, 11):
@@ -116,7 +117,7 @@ def main():
     assert source.count(boundary) == 1
     source = source.replace(boundary, ',\n' + glyph_text(lowercase) + ',\n' + glyph_text(uppercase) + boundary)
     source = source.replace('familyName = "Funnel Display";', 'familyName = "Funnel Display Calliopedia";')
-    source = source.replace('versionMinor = 1;', 'versionMinor = 3;')
+    source = source.replace('versionMinor = 1;', 'versionMinor = 4;')
     # The existing automatic class is explicitly stored in the Glyphs source.
     source = source.replace('code = "A Aacute ', 'code = "Schwa A Aacute ', 1)
     SOURCE.write_text(source, encoding='utf-8', newline='\n')

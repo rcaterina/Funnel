@@ -1,4 +1,4 @@
-# Funnel Display Calliopedia 1.003
+# Funnel Display Calliopedia 1.004
 
 This derivative adds Azerbaijani **Ə** (U+018F) and **ə** (U+0259) to Funnel
 Display's complete existing character set. Upstream commit:
@@ -13,7 +13,8 @@ The full notice is also embedded in name ID 13 of the generated fonts.
 - `Schwa` starts from the enlarged lowercase design. Native weight
   interpolation compensates the side and crown against the existing capital
   `O`, separately along x and y. Capital overshoots remain 12 units. The crossbar
-  is balanced to the O side stroke, preserving continuous adjoining curves.
+  uses 95% of the O side stroke, preserving continuous adjoining curves.
+  This reduces the 1.003 bar by 5% while keeping its center and the bowl unchanged.
   Uniform erosion is avoided: it would thin the crossbar more than the bowl.
   This replaces the 1.002 capital assembled from O/E/G metrics after visual review.
 - Both compatible masters contain the new outlines and top/bottom anchors.
@@ -37,7 +38,7 @@ python scripts/proof_calliopedia.py
 ```
 
 The build produces a variable TTF and static 700/800 TTF and WOFF2 files in
-`fonts/Funnel_Display/calliopedia/1.003/`, with a SHA-256 manifest. Fixed timestamps make
+`fonts/Funnel_Display/calliopedia/1.004/`, with a SHA-256 manifest. Fixed timestamps make
 the build reproducible with the recorded tool versions. This fontmake build has
 no TrueType autohinting; the delivered fonts are intended for display headings.
 
@@ -48,7 +49,7 @@ An optional `--titles path/to/private-audit.json` checks a local catalog audit;
 private data is never copied into this repository. That check substitutes the
 correct Romanian comma-below character for the known legacy spelling.
 
-`proofs/calliopedia/1.003/schwa-700-800.png` shows both weights at display and smaller
+`proofs/calliopedia/1.004/schwa-700-800.png` shows both weights at display and smaller
 sizes, with control letters and kerning pairs. The adjacent comparison proof shows the previous and revised capital side by side.
 
 ## Integration
