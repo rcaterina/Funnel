@@ -1,4 +1,4 @@
-# Funnel Display Calliopedia 1.002
+# Funnel Display Calliopedia 1.003
 
 This derivative adds Azerbaijani **Ə** (U+018F) and **ə** (U+0259) to Funnel
 Display's complete existing character set. Upstream commit:
@@ -10,10 +10,12 @@ The full notice is also embedded in name ID 13 of the generated fonts.
 
 - `schwa` is the existing `e` rotated 180 degrees around the advance-width and
   x-height center, without scaling. It uses the round lowercase kerning groups.
-- `Schwa` is constructed at cap height from the unscaled `O` bowl curves, the `E`
-  crossbar thickness and the mirrored `G` aperture height. Cubic curves are split
-  at the required heights. Rotating that construction gives the capital schwa
-  without increasing stroke thickness. It uses the capital `O` kerning groups.
+- `Schwa` starts from the enlarged lowercase design. Native weight
+  interpolation compensates the side and crown against the existing capital
+  `O`, separately along x and y. Capital overshoots remain 12 units. The crossbar
+  is balanced to the O side stroke, preserving continuous adjoining curves.
+  Uniform erosion is avoided: it would thin the crossbar more than the bowl.
+  This replaces the 1.002 capital assembled from O/E/G metrics after visual review.
 - Both compatible masters contain the new outlines and top/bottom anchors.
   Existing glyph outlines and kerning pairs are unchanged.
 - Romanian **ț** (U+021B) and **Ț** (U+021A) already exist upstream. The legacy
@@ -35,7 +37,7 @@ python scripts/proof_calliopedia.py
 ```
 
 The build produces a variable TTF and static 700/800 TTF and WOFF2 files in
-`fonts/Funnel_Display/calliopedia/`, with a SHA-256 manifest. Fixed timestamps make
+`fonts/Funnel_Display/calliopedia/1.003/`, with a SHA-256 manifest. Fixed timestamps make
 the build reproducible with the recorded tool versions. This fontmake build has
 no TrueType autohinting; the delivered fonts are intended for display headings.
 
@@ -46,9 +48,8 @@ An optional `--titles path/to/private-audit.json` checks a local catalog audit;
 private data is never copied into this repository. That check substitutes the
 correct Romanian comma-below character for the known legacy spelling.
 
-`proofs/calliopedia/schwa-700-800.png` shows both weights at display and smaller
-sizes, with control letters and kerning pairs. It is a visual review aid, not a
-claim of professional typographic certification.
+`proofs/calliopedia/1.003/schwa-700-800.png` shows both weights at display and smaller
+sizes, with control letters and kerning pairs. The adjacent comparison proof shows the previous and revised capital side by side.
 
 ## Integration
 

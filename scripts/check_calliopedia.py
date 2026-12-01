@@ -10,7 +10,7 @@ from glyphsLib import GSFont
 import uharfbuzz as hb
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / 'fonts/Funnel_Display/calliopedia'
+OUTPUT = ROOT / 'fonts/Funnel_Display/calliopedia/1.003'
 SAMPLES = ['Fikrət Əmirov', 'ƏMİROV', 'Ofatinți', 'Antonín Dvořák', 'Leoš Janáček',
            'Witold Lutosławski', 'Łódź', 'Māori', 'ƏA AƏ VƏ ƏV TƏ ƏT', 'əa aə və əv tə ət']
 
@@ -51,13 +51,21 @@ def main():
             for old, new in zip(original.nodes, rotated.nodes):
                 assert old.position.x + new.position.x == e.width
                 assert old.position.y + new.position.y == master.xHeight
+        # Regression for the first capital design: its E-derived bar looked too
+        # light. The revised bar and side now match the capital O side stroke.
+        bowl = source.glyphs['O'].layers[master.id]
+        target_stem = bowl.paths[1].nodes[2].position.x - bowl.paths[0].nodes[8].position.x
+        bar = abs(capital.paths[0].nodes[9].position.y - capital.paths[1].nodes[5].position.y)
+        side = abs(capital.paths[0].nodes[9].position.x - capital.paths[0].nodes[17].position.x)
+        assert abs(bar - target_stem) <= 1, 'Capital crossbar is too light'
+        assert abs(side - target_stem) <= 1, 'Capital side stroke changed weight'
         # Both masters must have the same topology for interpolation.
         reference = source.glyphs['Schwa'].layers[source.masters[0].id]
         assert [len(path.nodes) for path in capital.paths] == [len(path.nodes) for path in reference.paths]
     for weight, upstream_style in [(700, 'Bold'), (800, 'ExtraBold')]:
         upstream = TTFont(ROOT / f'fonts/Funnel_Display/ttf/FunnelDisplay-{upstream_style}.ttf')
-        ttf = TTFont(OUTPUT / f'funnel-display-calliopedia-1.002-{weight}.ttf')
-        web = TTFont(OUTPUT / f'funnel-display-calliopedia-1.002-{weight}.woff2')
+        ttf = TTFont(OUTPUT / f'funnel-display-calliopedia-1.003-{weight}.ttf')
+        web = TTFont(OUTPUT / f'funnel-display-calliopedia-1.003-{weight}.woff2')
         cmap = ttf.getBestCmap()
         assert set(upstream.getBestCmap()) <= set(cmap), 'Upstream coverage lost'
         assert {0x018F, 0x0259, 0x021B, 0x021A} <= set(cmap)
