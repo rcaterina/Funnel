@@ -10,7 +10,7 @@ tag = wght;
 classes = (
 {
 automatic = 1;
-code = "A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek F G Gbreve Gcommaaccent Gdotaccent H Hbar I IJ Iacute Icircumflex Idieresis Idotaccent Igrave Imacron Iogonek J Jacute K Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Odieresis Ograve Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scommaaccent Germandbls T Tcaron Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ygrave Z Zacute Zcaron Zdotaccent";
+code = "Schwa A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atilde AE B C Cacute Ccaron Ccedilla Cdotaccent D Dcaron Dcroat Eth E Eacute Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek F G Gbreve Gcommaaccent Gdotaccent H Hbar I IJ Iacute Icircumflex Idieresis Idotaccent Igrave Imacron Iogonek J Jacute K Kcommaaccent L Lacute Lcaron Lcommaaccent Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Ocircumflex Odieresis Ograve Ohungarumlaut Omacron Oslash Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scommaaccent Germandbls T Tcaron Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ygrave Z Zacute Zcaron Zdotaccent";
 name = Uppercase;
 }
 );
@@ -43,7 +43,7 @@ value = "A931EBE4-BC38-4F2A-894C-3FB7E511A35E";
 }
 );
 date = "2025-06-18 13:26:31 +0000";
-familyName = "Funnel Display";
+familyName = "Funnel Display Calliopedia";
 featurePrefixes = (
 {
 automatic = 1;
@@ -49695,6 +49695,478 @@ width = 600;
 }
 );
 unicode = 731;
+},
+{
+category = Letter;
+glyphname = schwa;
+kernLeft = d;
+kernRight = b;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = "(340.0, 600)";
+},
+{
+name = bottom;
+pos = "(340.0, 0)";
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(168,611,o),
+(64,490,o),
+(64,296,cs),
+(64,97,o),
+(178,-11,o),
+(351,-11,cs),
+(432,-11,o),
+(486,1,o),
+(546,28,c),
+(546,108,l),
+(483,80,o),
+(430,67,o),
+(355,67,cs),
+(231,67,o),
+(161,142,o),
+(159,283,c),
+(573,283,l),
+(573,340,ls),
+(573,503,o),
+(482,611,o),
+(329,611,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(430,537,o),
+(477,463,o),
+(478,356,c),
+(160,356,l),
+(171,470,o),
+(230,537,o),
+(328,537,cs)
+);
+}
+);
+};
+layerId = "A931EBE4-BC38-4F2A-894C-3FB7E511A35E";
+shapes = (
+{
+closed = 1;
+nodes = (
+(187,612,o),
+(89,543,o),
+(58,421,c),
+(154,421,l),
+(177,492,o),
+(240,530,o),
+(327,530,cs),
+(453,530,o),
+(533,449,o),
+(538,311,c),
+(52,311,l),
+(52,269,ls),
+(52,98,o),
+(161,-12,o),
+(330,-12,cs),
+(510,-12,o),
+(628,109,o),
+(628,298,cs),
+(628,489,o),
+(510,612,o),
+(326,612,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(514,131,o),
+(439,68,o),
+(331,68,cs),
+(223,68,o),
+(152,131,o),
+(143,239,c),
+(533,239,l)
+);
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+com.schriftgestaltung.Glyphs.category = Letter;
+com.schriftgestaltung.Glyphs.script = latin;
+com.schriftgestaltung.Glyphs.subCategory = Lowercase;
+};
+width = 680;
+},
+{
+anchors = (
+{
+name = top;
+pos = "(340.0, 600)";
+},
+{
+name = bottom;
+pos = "(340.0, 0)";
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(168,611,o),
+(64,490,o),
+(64,296,cs),
+(64,97,o),
+(178,-11,o),
+(351,-11,cs),
+(432,-11,o),
+(486,1,o),
+(546,28,c),
+(546,108,l),
+(483,80,o),
+(430,67,o),
+(355,67,cs),
+(231,67,o),
+(161,142,o),
+(159,283,c),
+(573,283,l),
+(573,340,ls),
+(573,503,o),
+(482,611,o),
+(329,611,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(430,537,o),
+(477,463,o),
+(478,356,c),
+(160,356,l),
+(171,470,o),
+(230,537,o),
+(328,537,cs)
+);
+}
+);
+};
+layerId = "3CBDEB72-8799-4680-B3B3-51A575E4F961";
+shapes = (
+{
+closed = 1;
+nodes = (
+(166,612,o),
+(55,534,o),
+(29,403,c),
+(213,403,l),
+(229,448,o),
+(264,468,o),
+(329,468,cs),
+(411,468,o),
+(461,428,o),
+(475,351,c),
+(28,351,l),
+(28,292,ls),
+(28,103,o),
+(143,-12,o),
+(335,-12,cs),
+(530,-12,o),
+(652,107,o),
+(652,298,cs),
+(652,490,o),
+(527,612,o),
+(328,612,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(455,166,o),
+(408,132,o),
+(334,132,cs),
+(259,132,o),
+(216,165,o),
+(204,231,c),
+(472,231,l)
+);
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+com.schriftgestaltung.Glyphs.category = Letter;
+com.schriftgestaltung.Glyphs.script = latin;
+com.schriftgestaltung.Glyphs.subCategory = Lowercase;
+};
+width = 680;
+}
+);
+subCategory = Lowercase;
+unicode = 601;
+},
+{
+category = Letter;
+glyphname = Schwa;
+kernLeft = C;
+kernRight = D;
+layers = (
+{
+anchors = (
+{
+name = top;
+pos = "(460.0, 810)";
+},
+{
+name = bottom;
+pos = "(460.0, 0)";
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(804,652,o),
+(676,813,o),
+(439,813,cs),
+(189,813,o),
+(68,648,o),
+(68,402,cs),
+(68,156,o),
+(188,-11,o),
+(437,-11,cs),
+(677,-11,o),
+(804,154,o),
+(804,401,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(166,606,o),
+(252,731,o),
+(439,731,cs),
+(622,731,o),
+(706,608,o),
+(706,401,cs),
+(706,197,o),
+(623,70,o),
+(437,70,cs),
+(252,70,o),
+(166,198,o),
+(166,401,cs)
+);
+}
+);
+};
+layerId = "A931EBE4-BC38-4F2A-894C-3FB7E511A35E";
+shapes = (
+{
+closed = 1;
+nodes = (
+(82,570,c),
+(185,570,l),
+(232,677,o),
+(328,738,o),
+(460,738,c),
+(641,738,o),
+(756,623,o),
+(765,430,c),
+(56,430,l),
+(56,405,l),
+(56,151,o),
+(214,-12,o),
+(460,-12,c),
+(705,-12,o),
+(864,152,o),
+(864,405,c),
+(864,658,o),
+(704,822,o),
+(460,822,c),
+(274,822,o),
+(137,727,o)
+);
+},
+{
+closed = 1;
+nodes = (
+(766,405,l),
+(766,197,o),
+(649,72,o),
+(460,72,c),
+(270,72,o),
+(154,197,o),
+(154,405,c)
+);
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+com.schriftgestaltung.Glyphs.category = Letter;
+com.schriftgestaltung.Glyphs.script = latin;
+com.schriftgestaltung.Glyphs.subCategory = Uppercase;
+};
+width = 920;
+},
+{
+anchors = (
+{
+name = top;
+pos = "(460.0, 810)";
+},
+{
+name = bottom;
+pos = "(460.0, 0)";
+}
+);
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(804,652,o),
+(676,813,o),
+(439,813,cs),
+(189,813,o),
+(68,648,o),
+(68,402,cs),
+(68,156,o),
+(188,-11,o),
+(437,-11,cs),
+(677,-11,o),
+(804,154,o),
+(804,401,cs)
+);
+},
+{
+closed = 1;
+nodes = (
+(166,606,o),
+(252,731,o),
+(439,731,cs),
+(622,731,o),
+(706,608,o),
+(706,401,cs),
+(706,197,o),
+(623,70,o),
+(437,70,cs),
+(252,70,o),
+(166,198,o),
+(166,401,cs)
+);
+}
+);
+};
+layerId = "3CBDEB72-8799-4680-B3B3-51A575E4F961";
+shapes = (
+{
+closed = 1;
+nodes = (
+(58,527,c),
+(254,527,l),
+(287,609,o),
+(358,658,o),
+(460,658,c),
+(584,658,o),
+(662,586,o),
+(683,470,c),
+(44,470,l),
+(44,405,l),
+(44,148,o),
+(209,-12,o),
+(460,-12,c),
+(710,-12,o),
+(876,150,o),
+(876,405,c),
+(876,659,o),
+(710,822,o),
+(460,822,c),
+(253,822,o),
+(103,711,o)
+);
+},
+{
+closed = 1;
+nodes = (
+(688,405,l),
+(688,251,o),
+(606,152,o),
+(460,152,c),
+(314,152,o),
+(232,251,o),
+(232,405,c)
+);
+}
+);
+userData = {
+com.hugojourdan.ColorFlow = {
+"0" = 0;
+"1" = 0;
+"10" = 0;
+"11" = 0;
+"2" = 0;
+"3" = 0;
+"4" = 0;
+"5" = 0;
+"6" = 0;
+"7" = 0;
+"8" = 0;
+"9" = 0;
+};
+com.schriftgestaltung.Glyphs.category = Letter;
+com.schriftgestaltung.Glyphs.script = latin;
+com.schriftgestaltung.Glyphs.subCategory = Uppercase;
+};
+width = 920;
+}
+);
+subCategory = Uppercase;
+unicode = 399;
 }
 );
 instances = (
@@ -51666,5 +52138,5 @@ zero.numr = None;
 "com.hugojourdan.ColorFlow-selectedLayer-data" = "<null>";
 };
 versionMajor = 1;
-versionMinor = 1;
+versionMinor = 2;
 }

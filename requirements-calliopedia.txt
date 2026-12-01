@@ -1,0 +1,5 @@
+fontmake==3.12.2
+glyphsLib==6.17.2
+fonttools[woff]==4.69.1
+uharfbuzz==0.57.0
+Pillow==13.0.0
